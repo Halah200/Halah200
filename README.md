@@ -10,13 +10,6 @@ I'm interested in transforming raw data into meaningful insights and actionable 
 - Python
 - Power BI
 
-### 📊 Featured Projects
-
-**AdventureWorks Sales Analysis**
-- Sales performance analysis and interactive dashboard built using Power BI.
-
-More projects coming soon!
-
 ### 🎯 Currently
 - Developing my data analysis skills through hands-on projects.
 - Improving my skills in data visualization and analytical thinking.
