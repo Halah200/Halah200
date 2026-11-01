@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Halah 👋
 
-<!--
-**Halah200/Halah200** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst
 
-Here are some ideas to get you started:
+I'm interested in transforming raw data into meaningful insights and actionable business recommendations. I enjoy exploring data, identifying patterns, and presenting findings in a clear and practical way.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tools & Technologies
+- Excel
+- SQL
+- Python
+- Power BI
+
+### 📊 Featured Projects
+
+**AdventureWorks Sales Analysis**
+- Sales performance analysis and interactive dashboard built using Power BI.
+
+More projects coming soon!
+
+### 🎯 Currently
+- Developing my data analysis skills through hands-on projects.
+- Improving my skills in data visualization and analytical thinking.
+- Building a portfolio of practical data analysis projects.
+
+### 📫 Connect with Me
+- LinkedIn: [Add your LinkedIn URL]
+- Email: [Add your email]
