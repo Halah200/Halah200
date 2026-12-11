@@ -13,8 +13,8 @@ I'm interested in transforming raw data into meaningful insights and actionable 
 ### 🎯 Currently
 - Developing my data analysis skills through hands-on projects.
 - Improving my skills in data visualization and analytical thinking.
-- Building a portfolio of practical data analysis projects.
+
 
 ### 📫 Connect with Me
 - LinkedIn: [Add your LinkedIn URL]
-- Email: [Add your email]
+- Email: [HalahAladhali@hotmail.com]
