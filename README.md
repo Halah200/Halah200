@@ -16,5 +16,5 @@ I'm interested in transforming raw data into meaningful insights and actionable 
 
 
 ### 📫 Connect with Me
-- LinkedIn: [https://x.com/Analatica2]
+- X: [https://x.com/Analatica2]
 - Email: [HalahAladhali@hotmail.com]
