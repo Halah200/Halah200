@@ -1,20 +1,27 @@
-# Hi, I'm Halah 👋
+# Halah | Data Analyst Portfolio
 
-### Aspiring Data Analyst
+Welcome to my portfolio! I'm an aspiring Data Analyst interested in transforming raw data into meaningful insights and practical recommendations.
 
-I'm interested in transforming raw data into meaningful insights and actionable business recommendations. I enjoy exploring data, identifying patterns, and presenting findings in a clear and practical way.
+## 🌐 Portfolio Website
 
-### 🛠️ Tools & Technologies
+**[Visit my portfolio](https://halah200.github.io/Halah200/)**
+
+Explore my background, analytical toolkit, selected projects, and contact information.
+
+## 🛠️ Tools & Technologies
+
 - Excel
 - SQL
 - Python
 - Power BI
 
-### 🎯 Currently
-- Developing my data analysis skills through hands-on projects.
-- Improving my skills in data visualization and analytical thinking.
+## 📌 Featured Projects
 
+- [Student Performance Analysis](https://github.com/Halah200/Student-Performance-Analysis) — Exploring academic and contextual patterns across Mathematics and Portuguese.
+- [AdventureWorks Sales Dashboard](https://github.com/Halah200/adventureworks-sales-dashboard) — Analyzing sales, profitability, products, regions, and customers in Power BI.
+- [House Price Prediction](https://github.com/Halah200/House-Price-Prediction-from-Living-Area-Simple-Linear-Regression-) — Simple linear regression using Python and scikit-learn.
 
-### 📫 Connect with Me
-- X: [https://x.com/Analatica2]
-- Email: [HalahAladhali@hotmail.com]
+## 📫 Connect with Me
+
+- X: [@Analatica2](https://x.com/Analatica2)
+- Email: [HalahAladhali@hotmail.com](mailto:HalahAladhali@hotmail.com)
